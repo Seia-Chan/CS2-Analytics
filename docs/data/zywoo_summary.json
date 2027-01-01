@@ -2,7 +2,7 @@
   "playerId": "cs2-player-11893",
   "playerName": "ZywOo",
   "source": "Cito API",
-  "asOf": "2026-12-30T10:07:00.741Z",
+  "asOf": "2027-01-01T10:37:00.366Z",
   "career": {
     "matches": 292,
     "maps": 679,
@@ -16,12 +16,12 @@
     "headshotCoverage": 1
   },
   "recent": {
-    "sampleSize": 10,
-    "totalAvailableMaps": 12,
-    "hasMore": true,
-    "averageADR": 95.96,
-    "averageKAST": 0.7986,
-    "averageRating": 1.271,
+    "sampleSize": 9,
+    "totalAvailableMaps": 9,
+    "hasMore": false,
+    "averageADR": 93.1778,
+    "averageKAST": 0.7993,
+    "averageRating": 1.2689,
     "ratingVersion": "cito_rating_1",
     "maps": [
       {
@@ -176,23 +176,6 @@
         "headshotRate": 0.6452,
         "firstKills": 4,
         "firstDeaths": 2
-      },
-      {
-        "matchId": "cs2-match-2400760",
-        "mapName": "Inferno",
-        "date": "2026-12-02T09:30:00.000Z",
-        "team": "Vitality",
-        "kills": 25,
-        "deaths": 17,
-        "assists": 2,
-        "kdRatio": 1.4706,
-        "adr": 121,
-        "kast": 0.7917,
-        "rating": 1.29,
-        "ratingVersion": "cito_rating_1",
-        "headshotRate": 0.48,
-        "firstKills": 4,
-        "firstDeaths": 1
       }
     ]
   },

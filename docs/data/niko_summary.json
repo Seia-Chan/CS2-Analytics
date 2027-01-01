@@ -2,7 +2,7 @@
   "playerId": "cs2-player-3741",
   "playerName": "NiKo",
   "source": "Cito API",
-  "asOf": "2026-12-30T10:07:00.741Z",
+  "asOf": "2027-01-01T10:37:00.366Z",
   "career": {
     "matches": 282,
     "maps": 676,
@@ -16,12 +16,12 @@
     "headshotCoverage": 1
   },
   "recent": {
-    "sampleSize": 10,
-    "totalAvailableMaps": 10,
+    "sampleSize": 7,
+    "totalAvailableMaps": 7,
     "hasMore": false,
-    "averageADR": 76.68,
-    "averageKAST": 0.7098,
-    "averageRating": 1.006,
+    "averageADR": 64.5,
+    "averageKAST": 0.6513,
+    "averageRating": 0.8814,
     "ratingVersion": "cito_rating_1",
     "maps": [
       {
@@ -142,57 +142,6 @@
         "headshotRate": 0.6875,
         "firstKills": 3,
         "firstDeaths": 3
-      },
-      {
-        "matchId": "cs2-match-2400756",
-        "mapName": "Nuke",
-        "date": "2026-12-02T04:00:00.000Z",
-        "team": "Falcons",
-        "kills": 10,
-        "deaths": 9,
-        "assists": 8,
-        "kdRatio": 1.1111,
-        "adr": 73.4,
-        "kast": 0.7895,
-        "rating": 1.17,
-        "ratingVersion": "cito_rating_1",
-        "headshotRate": 0.6,
-        "firstKills": 2,
-        "firstDeaths": 1
-      },
-      {
-        "matchId": "cs2-match-2400756",
-        "mapName": "Mirage",
-        "date": "2026-12-02T04:00:00.000Z",
-        "team": "Falcons",
-        "kills": 19,
-        "deaths": 19,
-        "assists": 4,
-        "kdRatio": 1.0,
-        "adr": 100.3,
-        "kast": 0.75,
-        "rating": 1.05,
-        "ratingVersion": "cito_rating_1",
-        "headshotRate": 0.6316,
-        "firstKills": 4,
-        "firstDeaths": 4
-      },
-      {
-        "matchId": "cs2-match-2400756",
-        "mapName": "Cache",
-        "date": "2026-12-02T04:00:00.000Z",
-        "team": "Falcons",
-        "kills": 22,
-        "deaths": 10,
-        "assists": 6,
-        "kdRatio": 2.2,
-        "adr": 141.6,
-        "kast": 1,
-        "rating": 1.67,
-        "ratingVersion": "cito_rating_1",
-        "headshotRate": 0.5455,
-        "firstKills": 1,
-        "firstDeaths": 1
       }
     ]
   },
