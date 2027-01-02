@@ -2,7 +2,7 @@
   "playerId": "cs2-player-21167",
   "playerName": "donk",
   "source": "Cito API",
-  "asOf": "2027-01-01T10:37:00.366Z",
+  "asOf": "2027-01-02T09:52:00.472Z",
   "career": {
     "matches": 279,
     "maps": 635,
@@ -17,7 +17,7 @@
   },
   "recent": {
     "sampleSize": 10,
-    "totalAvailableMaps": 13,
+    "totalAvailableMaps": 11,
     "hasMore": true,
     "averageADR": 86.56,
     "averageKAST": 0.7849,

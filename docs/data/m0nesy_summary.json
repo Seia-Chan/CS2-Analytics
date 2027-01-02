@@ -2,7 +2,7 @@
   "playerId": "cs2-player-19230",
   "playerName": "m0NESY",
   "source": "Cito API",
-  "asOf": "2027-01-01T10:37:00.366Z",
+  "asOf": "2027-01-02T09:52:00.472Z",
   "career": {
     "matches": 274,
     "maps": 652,
@@ -16,12 +16,12 @@
     "headshotCoverage": 1
   },
   "recent": {
-    "sampleSize": 7,
-    "totalAvailableMaps": 7,
+    "sampleSize": 5,
+    "totalAvailableMaps": 5,
     "hasMore": false,
-    "averageADR": 81.7,
-    "averageKAST": 0.7207,
-    "averageRating": 1.1486,
+    "averageADR": 73.0,
+    "averageKAST": 0.699,
+    "averageRating": 1.072,
     "ratingVersion": "cito_rating_1",
     "maps": [
       {
@@ -108,40 +108,6 @@
         "headshotRate": 0.3333,
         "firstKills": 2,
         "firstDeaths": 5
-      },
-      {
-        "matchId": "cs2-match-2400768",
-        "mapName": "Anubis",
-        "date": "2026-12-03T08:25:00.000Z",
-        "team": "Falcons",
-        "kills": 32,
-        "deaths": 16,
-        "assists": 6,
-        "kdRatio": 2.0,
-        "adr": 113.7,
-        "kast": 0.8,
-        "rating": 1.45,
-        "ratingVersion": "cito_rating_1",
-        "headshotRate": 0.25,
-        "firstKills": 6,
-        "firstDeaths": 0
-      },
-      {
-        "matchId": "cs2-match-2400768",
-        "mapName": "Mirage",
-        "date": "2026-12-03T08:25:00.000Z",
-        "team": "Falcons",
-        "kills": 21,
-        "deaths": 14,
-        "assists": 3,
-        "kdRatio": 1.5,
-        "adr": 93.2,
-        "kast": 0.75,
-        "rating": 1.23,
-        "ratingVersion": "cito_rating_1",
-        "headshotRate": 0.5238,
-        "firstKills": 3,
-        "firstDeaths": 1
       }
     ]
   },
